@@ -1,3 +1,5 @@
+[О системах контроля версий](https://github.com/devstarter/ii/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9)
+
 [![Git](http://img.youtube.com/vi/HRQ1r-nKG-w/0.jpg)](http://www.youtube.com/watch?v=HRQ1r-nKG-w)
 
 1. Установка Git http://msysgit.github.io, GUI https://code.google.com/p/tortoisegit/wiki/Download

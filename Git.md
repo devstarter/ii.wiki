@@ -1,5 +1,5 @@
 1. Установка Git http://msysgit.github.io, GUI https://code.google.com/p/tortoisegit/wiki/Download
-2. Добавить в Path
+2. [Добавить в Path](http://clip2net.com/s/iuLWXk)
 3. Fork проекта
 4. Загрузка проекта `git clone https://github.com/<ваш аккаунт>/ii.git`
 5. Обновление проекта

@@ -1,4 +1,4 @@
-1. Установка Git http://msysgit.github.io
+1. Установка Git http://msysgit.github.io, GUI https://code.google.com/p/tortoisegit/wiki/Download
 2. Добавить в Path
 3. Fork проекта
 4. Загрузка проекта `git clone https://github.com/<ваш аккаунт>/ii.git`

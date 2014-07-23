@@ -1,4 +1,5 @@
 [![Git](http://img.youtube.com/vi/HRQ1r-nKG-w/0.jpg)](http://www.youtube.com/watch?v=HRQ1r-nKG-w)
+
 1. Установка Git http://msysgit.github.io, GUI https://code.google.com/p/tortoisegit/wiki/Download
 2. [Добавить в Path](http://clip2net.com/s/iuLWXk)
 3. Fork проекта

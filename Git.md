@@ -3,6 +3,9 @@
 [![Git](http://img.youtube.com/vi/HRQ1r-nKG-w/0.jpg)](http://www.youtube.com/watch?v=HRQ1r-nKG-w)
 
 1. Установка Git http://msysgit.github.io, GUI https://code.google.com/p/tortoisegit/wiki/Download
+1а. Нужно указать Ваше имя и адрес электронной почты
+    * `git config --global user.name "John Doe"`
+    * `git config --global user.email johndoe@example.com`
 2. [Добавить в Path](http://clip2net.com/s/iuLWXk)
 3. Fork проекта
 4. Загрузка проекта `git clone https://github.com/<ваш аккаунт>/ii.git`

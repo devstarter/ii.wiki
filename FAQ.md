@@ -1,4 +1,4 @@
 ### RegExp
 
-* http://habrahabr.ru/post/115825/
-* http://www.regexr.com/
+* [Регулярные выражения, пособие для новичков. Часть 1](http://habrahabr.ru/post/115825)
+* [Инструмент для проверки и подбора выражений](http://www.regexr.com)

@@ -6,7 +6,7 @@
 2. Нужно указать Ваше имя и адрес электронной почты
     * `git config --global user.name "John Doe"`
     * `git config --global user.email johndoe@example.com`
-3. ![Добавить в Path](https://cloud.githubusercontent.com/assets/1183619/4590175/6d9aaa38-505c-11e4-9cf5-1367f90c15d5.png)
+3. [Добавить в Path](https://cloud.githubusercontent.com/assets/1183619/4590175/6d9aaa38-505c-11e4-9cf5-1367f90c15d5.png)
 4. Fork проекта
 5. Загрузка проекта `git clone https://github.com/<ваш аккаунт>/ii.git`
 6. Обновление проекта

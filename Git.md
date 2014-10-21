@@ -20,3 +20,7 @@
 9. Отправить pull request
 
 В случае если `git push` выполнен, но обновления не появились на сервере, попробуйте `git push --all`
+
+Комманды GIT:
+
+![Комманды GIT](1.bp.blogspot.com/-h3R8XCg_d-c/UvXlfM5WzwI/AAAAAAAAAeI/bfFb1Fyu6WE/s1600/XwVzT.png)

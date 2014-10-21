@@ -23,4 +23,4 @@
 
 Комманды GIT:
 
-![Комманды GIT](1.bp.blogspot.com/-h3R8XCg_d-c/UvXlfM5WzwI/AAAAAAAAAeI/bfFb1Fyu6WE/s1600/XwVzT.png)
+![Комманды GIT](http://1.bp.blogspot.com/-h3R8XCg_d-c/UvXlfM5WzwI/AAAAAAAAAeI/bfFb1Fyu6WE/s1600/XwVzT.png)

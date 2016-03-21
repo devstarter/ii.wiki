@@ -28,3 +28,12 @@
 Комманды GIT:
 
 ![Комманды GIT](http://1.bp.blogspot.com/-h3R8XCg_d-c/UvXlfM5WzwI/AAAAAAAAAeI/bfFb1Fyu6WE/s1600/XwVzT.png)
+
+Инструкция по работе с задачами:
+--------------------------------
+
+1.Форкаем с upstream.master в свой origin.master (в IDEA -> Rebase my GitHub Fork)
+2.С upstream.master делаем новую ветку для работы (New Branch)
+3.После изменений в коде делаем коммит.
+4.Делаем Rebase с upstream.master(Onto)... (если много коммитов в списке и нужно слить в один, выбираем Squash All)
+5.Делаем Push в origin.master.("название новой ветки").

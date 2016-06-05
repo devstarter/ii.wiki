@@ -19,3 +19,7 @@
 Запускаем тест
 
 ![image](https://cloud.githubusercontent.com/assets/1183619/15807527/403bfcc4-2b69-11e6-9b96-8d57ccdadc8c.png)
+
+Тест успешный
+
+![image](https://cloud.githubusercontent.com/assets/1183619/15807542/bc4238ec-2b69-11e6-978d-6e4248af6fd3.png)
